@@ -672,7 +672,7 @@ F1 Score
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/Arshiya-Projects/FUTURE_ML_02.git
+git clone https://github.com/Arshiya-Projects/FUTURE_ML_02
 ```
 
 ### Step 2 — Open the Project
