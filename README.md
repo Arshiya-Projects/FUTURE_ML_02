@@ -452,7 +452,7 @@ These differences show why evaluating individual categories is important instead
 
 A confusion matrix was generated to analyze the relationship between actual and predicted ticket categories.
 
-![Support Ticket Category Confusion Matrix](visualizations/confusion_matrix.png)
+![Support Ticket Category Confusion Matrix](IT_Service_Ticket_Classification/outputs/visualizations/confusion_matrix.png)
 
 The confusion matrix helps identify:
 
@@ -467,7 +467,7 @@ The confusion matrix helps identify:
 
 The category distribution was visualized to understand the number of tickets in each category.
 
-![Support Ticket Category Distribution](visualizations/category_distribution.png)
+![Support Ticket Category Distribution](IT_Service_Ticket_Classification/outputs/visualizations/category_distribution.png)
 
 The dataset contains more Hardware and HR Support tickets compared with smaller categories such as Administrative rights and Internal Project.
 
@@ -672,7 +672,7 @@ F1 Score
 ### Step 1 — Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/support-ticket-classification.git
+git clone https://github.com/Arshiya-Projects/FUTURE_ML_02.git
 ```
 
 ### Step 2 — Open the Project
